@@ -1,0 +1,1 @@
+@include('errors._tpl', ['kode' => 419, 'judul' => 'Sesi Berakhir', 'pesan' => 'Sesi Anda sudah habis. Silakan muat ulang halaman dan coba lagi.'])

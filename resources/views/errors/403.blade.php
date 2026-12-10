@@ -1,0 +1,1 @@
+@include('errors._tpl', ['kode' => 403, 'judul' => 'Akses Ditolak', 'pesan' => 'Anda tidak memiliki hak akses ke halaman ini.'])
